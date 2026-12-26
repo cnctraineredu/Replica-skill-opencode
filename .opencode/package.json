@@ -1,0 +1,16 @@
+{
+  "name": "opencode-ecc",
+  "version": "1.0.0",
+  "description": "ECC-style agent system for OpenCode: agents, commands, skills, hooks, tools, memory and security.",
+  "main": "index.ts",
+  "scripts": {
+    "build": "echo 'OpenCode plugin: no build step required (TS loaded natively)'",
+    "install": "node scripts/install-apply.js --target opencode --profile full"
+  },
+  "keywords": ["opencode", "ecc", "ai-agents", "skills", "commands", "hooks"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cnctraineredu/Replica-skill-opencode.git"
+  }
+}

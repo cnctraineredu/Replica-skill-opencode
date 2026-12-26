@@ -1,0 +1,22 @@
+{
+  "id": "replica-omega",
+  "name": "Replica Omega",
+  "description": "The ultimate Reverse Engineering and Reconstruction Super-Skill. Orchestrates Ghidra, REA, and 11 Replica Skills to analyze, document, and rebuild software with professional clean-room precision.",
+  "dependencies": [
+    "replica-recon",
+    "replica-architect",
+    "replica-backend",
+    "replica-design",
+    "replica-brand",
+    "replica-build",
+    "replica-test",
+    "replica-diff",
+    "replica-deploy",
+    "replica-launch",
+    "replica-entrepreneur"
+  ],
+  "tools": {
+    "ghidra_path": "F:\\Tools\\Ghidra\\ghidra_12.2_PUBLIC",
+    "rea_enabled": true
+  }
+}

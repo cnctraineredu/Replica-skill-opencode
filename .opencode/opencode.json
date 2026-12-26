@@ -1,0 +1,194 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "name": "opencode-ecc",
+  "version": "1.0.0",
+  "description": "ECC-style agent system for OpenCode: agents, commands, skills, hooks, tools, memory and security.",
+  "instructions": [
+    ".opencode/instructions/SYSTEM.md",
+    ".opencode/skills/tdd-workflow/SKILL.md",
+    ".opencode/skills/security-review/SKILL.md",
+    ".opencode/skills/strategic-compact/SKILL.md",
+    ".opencode/skills/verification-loop/SKILL.md",
+    ".opencode/skills/api-design/SKILL.md",
+    ".opencode/skills/e2e-testing/SKILL.md"
+  ],
+  "agent": {
+    "build": {
+      "prompt": ".opencode/agents/build/INSTRUCTIONS.md",
+      "description": "Agente principal de desenvolvimento: implementa features, escreve testes e refatora."
+    },
+    "planner": {
+      "prompt": ".opencode/agents/planner/INSTRUCTIONS.md",
+      "description": "Planejamento de implementação: cria planos editáveis antes de codar."
+    },
+    "architect": {
+      "prompt": ".opencode/agents/architect/INSTRUCTIONS.md",
+      "description": "Design de sistema: escolhe stack, schema de banco e API."
+    },
+    "code-reviewer": {
+      "prompt": ".opencode/agents/code-reviewer/INSTRUCTIONS.md",
+      "description": "Revisão de código: checklist de qualidade, estilo e boas práticas."
+    },
+    "security-reviewer": {
+      "prompt": ".opencode/agents/security-reviewer/INSTRUCTIONS.md",
+      "description": "Análise de segurança: injeção, segredos, auth, validação de entrada."
+    },
+    "tdd-guide": {
+      "prompt": ".opencode/agents/tdd-guide/INSTRUCTIONS.md",
+      "description": "Desenvolvimento guiado por testes: ciclo RED-GREEN-REFACTOR com evidências."
+    },
+    "build-error-resolver": {
+      "prompt": ".opencode/agents/build-error-resolver/INSTRUCTIONS.md",
+      "description": "Resolve erros de build e compilação."
+    },
+    "e2e-runner": {
+      "prompt": ".opencode/agents/e2e-runner/INSTRUCTIONS.md",
+      "description": "Executa testes end-to-end e reporta falhas."
+    },
+    "doc-updater": {
+      "prompt": ".opencode/agents/doc-updater/INSTRUCTIONS.md",
+      "description": "Atualiza documentação a partir do código e das decisões tomadas."
+    },
+    "refactor-cleaner": {
+      "prompt": ".opencode/agents/refactor-cleaner/INSTRUCTIONS.md",
+      "description": "Limpeza de código morto e refatoração segura."
+    },
+    "loop-operator": {
+      "prompt": ".opencode/agents/loop-operator/INSTRUCTIONS.md",
+      "description": "Execução autônoma em loop: planeja, executa, verifica e repete até o Done."
+    },
+    "harness-optimizer": {
+      "prompt": ".opencode/agents/harness-optimizer/INSTRUCTIONS.md",
+      "description": "Ajuste de configuração do harness: contexto, modelos, hooks."
+    }
+  },
+  "command": {
+    "plan": {
+      "prompt": ".opencode/commands/plan.md",
+      "description": "Cria um plano de implementação editável antes de começar a codar."
+    },
+    "tdd": {
+      "prompt": ".opencode/commands/tdd.md",
+      "description": "Executa o fluxo TDD completo (RED, GREEN, REFACTOR)."
+    },
+    "code-review": {
+      "prompt": ".opencode/commands/code-review.md",
+      "description": "Revisa mudanças de código com checklist de qualidade."
+    },
+    "security": {
+      "prompt": ".opencode/commands/security.md",
+      "description": "Revisão de segurança do código e da configuração."
+    },
+    "build-fix": {
+      "prompt": ".opencode/commands/build-fix.md",
+      "description": "Corrige erros de build e compilação."
+    },
+    "e2e": {
+      "prompt": ".opencode/commands/e2e.md",
+      "description": "Executa testes end-to-end."
+    },
+    "refactor-clean": {
+      "prompt": ".opencode/commands/refactor-clean.md",
+      "description": "Remove código morto e limpa o código."
+    },
+    "orchestrate": {
+      "prompt": ".opencode/commands/orchestrate.md",
+      "description": "Workflow multi-agente: delega para agentes especializados."
+    },
+    "learn": {
+      "prompt": ".opencode/commands/learn.md",
+      "description": "Extrai padrões de sessões anteriores em skills reutilizáveis."
+    },
+    "checkpoint": {
+      "prompt": ".opencode/commands/checkpoint.md",
+      "description": "Salva o progresso atual da sessão."
+    },
+    "verify": {
+      "prompt": ".opencode/commands/verify.md",
+      "description": "Loop de verificação: testes, tipos, lint e build."
+    },
+    "eval": {
+      "prompt": ".opencode/commands/eval.md",
+      "description": "Execução de avaliações e métricas de qualidade."
+    },
+    "update-docs": {
+      "prompt": ".opencode/commands/update-docs.md",
+      "description": "Atualiza a documentação do projeto."
+    },
+    "test-coverage": {
+      "prompt": ".opencode/commands/test-coverage.md",
+      "description": "Análise de cobertura de testes."
+    },
+    "skill-create": {
+      "prompt": ".opencode/commands/skill-create.md",
+      "description": "Gera novas skills a partir do histórico do git."
+    },
+    "instinct-status": {
+      "prompt": ".opencode/commands/instinct-status.md",
+      "description": "Exibe instintos (padrões aprendidos) registrados."
+    },
+    "instinct-import": {
+      "prompt": ".opencode/commands/instinct-import.md",
+      "description": "Importa instintos de outra fonte."
+    },
+    "instinct-export": {
+      "prompt": ".opencode/commands/instinct-export.md",
+      "description": "Exporta instintos registrados."
+    },
+    "evolve": {
+      "prompt": ".opencode/commands/evolve.md",
+      "description": "Clusteriza instintos em padrões de nível superior."
+    },
+    "promote": {
+      "prompt": ".opencode/commands/promote.md",
+      "description": "Promove instintos do nível de sessão para o nível de projeto."
+    },
+    "projects": {
+      "prompt": ".opencode/commands/projects.md",
+      "description": "Lista projetos conhecidos e seus contextos."
+    },
+    "quality-gate": {
+      "prompt": ".opencode/commands/quality-gate.md",
+      "description": "Porta de qualidade antes de merge/deploy."
+    },
+    "harness-audit": {
+      "prompt": ".opencode/commands/harness-audit.md",
+      "description": "Auditoria da configuração do harness (segurança, hooks, MCP)."
+    },
+    "setup-pm": {
+      "prompt": ".opencode/commands/setup-pm.md",
+      "description": "Configura o gerenciador de pacotes do projeto."
+    },
+    "go-review": {
+      "prompt": ".opencode/commands/go-review.md",
+      "description": "Revisão de código Go."
+    },
+    "rust-review": {
+      "prompt": ".opencode/commands/rust-review.md",
+      "description": "Revisão de código Rust."
+    },
+    "model-route": {
+      "prompt": ".opencode/commands/model-route.md",
+      "description": "Roteamento de modelo por tipo de tarefa."
+    },
+    "loop-start": {
+      "prompt": ".opencode/commands/loop-start.md",
+      "description": "Inicia loop autônomo de execução."
+    },
+    "loop-status": {
+      "prompt": ".opencode/commands/loop-status.md",
+      "description": "Exibe status do loop autônomo."
+    }
+  },
+  "skills": {
+    "paths": [
+      ".opencode/skills",
+      "skills"
+    ]
+  },
+  "hooks": {
+    "enabled": true,
+    "profile": "standard",
+    "disabled": []
+  }
+}
